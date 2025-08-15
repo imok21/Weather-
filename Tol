@@ -1,0 +1,7 @@
+#EXTINF:-1 tvg-id="LOCAL.ph" tvg-logo="https://example.com/sports_logo.png" group-title="Amazon News",Accu Weather
+
+#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
+
+#KODIPROP:inputstream.adaptive.license_key=4432dddbd5073d1652f5d5bda18ebfe8:6124b92234e001109b00cceb7a637252
+
+https://otte.live.cf.ww.aiv-cdn.net/iad-nitro/live/clients/dash-sd/enc/ddhavom0kr/out/v1/9b5be325065d4ea380e65f3518622bfb/cenc-sd.mpd
